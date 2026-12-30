@@ -12,3 +12,7 @@ token*
 # Python
 __pycache__/
 .venv/
+
+# watcher.py: токен бота и журнал
+config.json
+*.log
