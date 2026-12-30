@@ -1,0 +1,14 @@
+# секреты и сессии
+.env
+.env.*
+!.env.example
+*.session
+cookies*
+token*
+
+# записи трафика
+*.har
+
+# Python
+__pycache__/
+.venv/
